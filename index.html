@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BodyArtBlack</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-text">
+            <h1>BodyArtBlack</h1>
+            <p>Tatuajes que cuentan historias únicas</p>
+        </div>
+    </header>
+
+    <main class="contenido-principal">
+
+        
+        <section class="productos">
+
+            <div class="producto">
+                <img src="img/farshid-jhm-moghadam-eylL8CXq6N0-unsplash.jpg" alt="Tatuaje Estilo Animé" loading="lazy">
+                <div class="info">
+                    <h3>Tatuaje Estilo Animé</h3>
+                    <p>Estilo inspirado en arte anime y cómic.</p>
+                    <p class="precio">$80.000</p>
+                </div>
+            </div>
+
+            <div class="producto">
+                <img src="img/seyi-ariyo-LEjVES-wIIc-unsplash.jpg" alt="Tatuaje Brazo" loading="lazy">
+                <div class="info">
+                    <h3>Tatuaje para Brazo</h3>
+                    <p>Diseño en negro sólido con detalles definidos.</p>
+                    <p class="precio">$70.000</p>
+                </div>
+            </div>
+
+            <div class="producto">
+                <img src="img/steven-erixon-SBrxqx8Vvhg-unsplash.jpg" alt="Tatuaje Cuello" loading="lazy">
+                <div class="info">
+                    <h3>Tatuaje para Cuello</h3>
+                    <p>Diseño delicado con detalles finos.</p>
+                    <p class="precio">$60.000</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- FORMULARIO WHATSAPP -->
+        <aside class="consulta">
+            <h2>Consulta rápida</h2>
+
+            <form id="form-whatsapp">
+                <input type="text" id="nombre" placeholder="Tu nombre" required>
+                <input type="text" id="idea" placeholder="¿Qué tatuaje quieres?" required>
+
+                <button type="submit">
+                    Enviar por WhatsApp
+                </button>
+            </form>
+        </aside>
+
+    </main>
+
+    
+    <footer>
+        <p>© 2026 BodyArtBlack - Todos los derechos reservados</p>
+    </footer>
+
+    <!-- SCRIPT WHATSAPP -->
+    <script>
+        document.getElementById("form-whatsapp").addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const nombre = document.getElementById("nombre").value;
+            const idea = document.getElementById("idea").value;
+
+            const numero = "972793226"; 
+
+            const mensaje = `Hola, soy ${nombre} y me interesa este tatuaje: ${idea}`;
+            const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`;
+
+            window.open(url, "_blank");
+        });
+    </script>
+
+    <!-- BOTONES REDES SOCIALES -->
+<div class="redes-flotantes">
+
+    <a href="https://instagram.com/pipebodyart" target="_blank" class="btn-red instagram">
+        IG
+    </a>
+
+    <a href="https://api.whatsapp.com/send?phone=56972793226" target="_blank" class="btn-red whatsapp">
+    WA
+</a>
+
+</div>
+</body>
+</html>
